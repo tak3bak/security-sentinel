@@ -7,7 +7,7 @@ starlette==1.7.0
 # HTTP & Networking
 requests==2.34.2
 urllib3==2.8.0
-httpx==0.28.1
+httpx==0.29.0
 # Security & Cryptography
 cryptography==50.0.1
 passlib[bcrypt]==1.7.4
