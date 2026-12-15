@@ -10,7 +10,7 @@ urllib3==2.8.0
 httpx==0.28.1
 # Security & Cryptography
 cryptography==50.0.1
-passlib[bcrypt]==1.7.4
+passlib[bcrypt]==1.9.6
 # Templating & Utilities
 jinja2==3.1.6
 python-multipart==0.0.32
